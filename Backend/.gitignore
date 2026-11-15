@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+
+# The .gitignore in the folder above ignores solution files. This one is needed.
+!PharmaKos.sln

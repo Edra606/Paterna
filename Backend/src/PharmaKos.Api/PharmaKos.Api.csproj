@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\PharmaKos.Infrastructure\PharmaKos.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

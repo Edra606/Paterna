@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\PharmaKos.Domain\PharmaKos.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
